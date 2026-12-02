@@ -229,7 +229,7 @@ const siteData = {
 
   // --- Services ---
   services: {
-    "Program Committees": [
+    "Program Committee Member": [
       "Program Committee Member, USENIX Security Symposium (USENIX Security) 2027",
       "Program Committee Member, ACM Multimedia Conference (ACM MM) 2025, 2026",
       "Program Committee Member, AAAI Conference on Artificial Intelligence (AAAI) 2027",
@@ -237,12 +237,12 @@ const siteData = {
       "Artifact Evaluation Committee Member, Network and Distributed System Security Symposium (NDSS) 2027",
       "Artifact Evaluation Committee Member, IEEE Symposium on Security and Privacy (IEEE S&P) 2027",
     ],
-    "External Reviewers": [
+    "External Reviewer": [
       "USENIX Security Symposium (USENIX Security) 2024, 2027",
       "ACM Conference on Computer and Communications Security (CCS) 2026",
       "IEEE Symposium on Security and Privacy (S&P) 2027"
     ],
-    "Journal Reviewers": [
+    "Journal Reviewer": [
       "IEEE Transactions on Information Forensics and Security (TIFS)",
       "IEEE Transactions on Dependable and Secure Computing (TDSC)",
       "IEEE Transactions on Image Processing (TIP)",
