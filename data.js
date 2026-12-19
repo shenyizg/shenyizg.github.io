@@ -266,6 +266,11 @@ const siteData = {
   // --- Talks ---
   talks: [
     {
+      title: "MMAligner: Safeguarding Multimodal Large Language Models through Representation Calibration",
+      detail: "ACM CCS 2026",
+      link: "files/MMAligner-ACM-CCS-2026.pdf"
+    },
+    {
       title: "ACM SIGSAC China Postgraduate Academic Forum on Cyberspace Security",
       detail: "2025",
       link: "https://www.bilibili.com/video/BV1pEn7zdExm"
